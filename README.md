@@ -1,7 +1,9 @@
 # HexaPad
 
 A custom made macropad!
-
+![HexaPad Display](sc1.png)
+![HexaPad Display](sc2.png)
+![HexaPad Display](sc3.png)
 ---
 ## Features:
 - 5-Key ergonomic design
