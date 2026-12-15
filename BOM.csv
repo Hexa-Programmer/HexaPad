@@ -1,10 +1,10 @@
-Part,                Quantity,        ,      Cost  ,Link,                                                                               
-Seed Studio XIAO        x1            ,      $8,  https://robu.in/product/seeeduino-xiao-arduino-microcontroller-samd21-cortex-m0/               
-I2C OLED                x1            ,      $2 ,  https://robu.in/product/0-91-inch-128x32-i2c-iic-serial-blue-oled-lcd-display-module/      
-Cherry MX               x5            ,      $3,   https://rajivelectronics.com/product/cherry-mx-black-switch?gad_source=1&gad_campaignid=24107160685&gbraid=0AAAABC43kOWqn7cIfTpFwSxFXwy6w-Zeg&gclid=CjwKCAiA54PZBhAqEiwAqaOYd0eNzMmfrNjhzmAuJqUYOpMXKSpWRMh71dmLhDNR_kMi0kx-mpHGxhoCLCEQAvD_BwE
-3D model               x1            ,       $5
-PCB                     x5            ,      $4,   JLCPCB
+Part,                Quantity,        ,      Unit Price  ,Link,                                                                               
+Seed Studio XIAO,        x1            ,      $8,  https://robu.in/product/seeeduino-xiao-arduino-microcontroller-samd21-cortex-m0/               
+I2C OLED ,               x1            ,      $2 ,  https://robu.in/product/0-91-inch-128x32-i2c-iic-serial-blue-oled-lcd-display-module/      
+Cherry MX ,              x5            ,      $3,   https://rajivelectronics.com/product/cherry-mx-black-switch?gad_source=1&gad_campaignid=24107160685&gbraid=0AAAABC43kOWqn7cIfTpFwSxFXwy6w-Zeg&gclid=CjwKCAiA54PZBhAqEiwAqaOYd0eNzMmfrNjhzmAuJqUYOpMXKSpWRMh71dmLhDNR_kMi0kx-mpHGxhoCLCEQAvD_BwE
+3D model ,              x1            ,       $5
+PCB  ,                   x5            ,      $4,   JLCPCB
 
-SHIPPING $2
+SHIPPING,, $2
 
-Total   $24
+Total,,   $24
